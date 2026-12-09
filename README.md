@@ -109,7 +109,7 @@ W("webcam", "Open Webcam."),                             // wait for the player
 
 ## Credits
 
-Made by **Beau** for Game Design and Programming.
+Made by **Beau and claude** for Game Design and Programming.
 
 <!-- Add anyone else who helped, and any tools or assets you used. -->
 
