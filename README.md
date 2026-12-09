@@ -50,6 +50,21 @@ When angelfish asks you to do something, a pink bar at the top of Messenger tell
 
 > Play with sound on. Headphones help.
 
+### Screens
+- **Start screen:** the title screen, with **Begin** (or **New game** and **Continue** if you have a save).
+- **The game:** five nights on nightmoth's desktop.
+- **Game over screen:** the ending screen. It shows which ending you got, how many of the five you've found, and a **Play again** button.
+
+---
+
+## Screenshots
+
+| Start screen | The desktop |
+| --- | --- |
+| ![Start screen](Screenshots/start.png) | ![Desktop](Screenshots/desktop.png) |
+| **Webcam** | **Game over screen** |
+| ![Webcam](Screenshots/webcam.png) | ![Ending](Screenshots/ending.png) |
+
 ---
 
 ## Running the project
@@ -107,11 +122,33 @@ W("webcam", "Open Webcam."),                             // wait for the player
 
 ---
 
-## Credits
+## Reflection
 
-Made by **Beau and claude** for Game Design and Programming.
+<!--
+Write this part in your own words. Some questions to answer:
+- What did you plan to make at first, and how did it change? Why?
+- What was the hardest bug or problem, and how did you figure it out?
+- What did you learn about Unity (scenes, cameras, UI, scripts, Git)?
+- What would you do differently, or add, with more time?
+- What are you proudest of?
+-->
 
-<!-- Add anyone else who helped, and any tools or assets you used. -->
+---
+
+## Credits and third-party contributions
+
+Made by **Beau and Claude** for Game Design and Programming.
+
+| What | Used for | License |
+| --- | --- | --- |
+| [Unity](https://unity.com) | Game engine | [Unity Terms of Service](https://unity.com/legal/terms-of-service) |
+| [TextMeshPro](https://docs.unity3d.com/Packages/com.unity.textmeshpro@latest) | All in-game text | [Unity Companion License](https://unity.com/legal/licenses/unity-companion-license) |
+| Liberation Sans (TextMeshPro's default font) | In-game font | [SIL Open Font License 1.1](https://openfontlicense.org) |
+| [Unity Input System](https://docs.unity3d.com/Packages/com.unity.inputsystem@latest) (if your project uses it) | Mouse and keyboard input | [Unity Companion License](https://unity.com/legal/licenses/unity-companion-license) |
+| [Claude](https://claude.ai) by Anthropic | AI help with code, story writing, and debugging | AI assistant; no license required |
+| [Shields.io](https://shields.io) | Badges at the top of this README | [CC0](https://github.com/badges/shields/blob/master/LICENSE) |
+
+All art in the game is made from simple shapes in code, and every sound is generated in code. No outside art or audio files are used.
 
 ## License
 
